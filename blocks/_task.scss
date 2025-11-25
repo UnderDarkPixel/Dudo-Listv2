@@ -1,0 +1,26 @@
+.task-thing {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #eef;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+}
+
+.task-info-data {
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.task-text {
+    flex-grow: 1;
+    margin-right: 15px;
+}
+
+.task-date {
+    font-size: 12px;
+    color: #6666;
+    margin-right: 15px;
+}

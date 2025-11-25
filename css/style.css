@@ -1,0 +1,121 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding-top: 50px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+#my_list {
+  list-style: none;
+  padding: 0;
+}
+
+span {
+  margin-right: 10px;
+}
+
+.typeinput {
+  padding-left: 10px;
+}
+
+.todo-app-container {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+}
+
+.input-container {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+#add_btn {
+  padding: 10px 15px;
+  background-color: #5cb85c;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 0 4px 4px 0;
+  font-size: 16px;
+  transition: background-color 0.2s;
+}
+
+#add_btn:hover {
+  background-color: #4cae4c;
+}
+
+.del-btn {
+  background-color: #d9534f;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 3px;
+  font-weight: bold;
+}
+
+.del-btn:hover {
+  background-color: #c9302c;
+}
+
+#clearAllBtn {
+  width: 100px;
+  height: 80px;
+  border-radius: 5px;
+  margin-left: 10px;
+  margin-right: 10px;
+  color: #fff;
+  background-color: red;
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+#input_data {
+  flex-grow: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px 0 0 4px;
+  font-size: 16px;
+}
+
+.task-thing {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #eef;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+}
+
+.task-info-data {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.task-text {
+  flex-grow: 1;
+  margin-right: 15px;
+}
+
+.task-date {
+  font-size: 12px;
+  color: rgba(102, 102, 102, 0.4);
+  margin-right: 15px;
+}/*# sourceMappingURL=style.css.map */
